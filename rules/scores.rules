@@ -1,0 +1,6 @@
+# 成绩表的检查规则
+name: str required min_length=1
+subject: str required choices=语文|数学|英语
+score: float required min=0 max=100
+exam_date: date required
+seat: int optional min=1

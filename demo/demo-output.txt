@@ -1,0 +1,25 @@
+数据: data/scores.csv
+规则: rules/scores.rules（5 个字段）
+第 2 行 通过  name=小明, subject=数学, score=88.0, exam_date=2026-12-20, seat=3
+第 3 行 不通过
+    score: 不能大于 100，实际是 105
+第 4 行 不通过
+    name: 不能为空
+    score: 应该是数字，实际是 'abc'
+第 5 行 不通过
+    score: 不能为空
+第 6 行 不通过
+    subject: 只能是 语文、数学、英语 之一，实际是 '物理'
+第 7 行 不通过
+    exam_date: 应该是日期（如 2026-12-24），实际是 '2026/12/20'
+第 8 行 不通过
+    seat: 不能小于 1，实际是 0
+第 9 行 不通过
+    score: 不能小于 0，实际是 -3
+第 10 行 通过  name=小杰, subject=英语, score=100.0, exam_date=2026-12-20, seat=8
+第 11 行 不通过
+    exam_date: 应该是日期（如 2026-12-24），实际是 '2026-13-01'
+
+共 10 行：通过 2 行，不通过 8 行
+出错字段统计: score 4 处，exam_date 2 处，name 1 处，seat 1 处，subject 1 处
+exit=1
